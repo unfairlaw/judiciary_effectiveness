@@ -1,0 +1,18 @@
+tribunal,id_orgao_julgador,vara,id_comunica_api,nome_orgao_api,match_type
+TJAC,3627,6ª VARA CÍVEL DE RIO BRANCO,103834,6ª Vara Cível da Comarca de Rio Branco,score_150
+TJAC,3622,2ª VARA CÍVEL DE RIO BRANCO,103835,2ª Vara Cível da Comarca de Rio Branco,score_150
+TJAC,3624,4ª VARA CÍVEL DE RIO BRANCO,103832,4ª Vara Cível da Comarca de Rio Branco,score_150
+TJAC,3623,3ª VARA CÍVEL DE RIO BRANCO,103833,3ª Vara Cível da Comarca de Rio Branco,score_150
+TJAC,3621,1ª VARA CÍVEL DE RIO BRANCO,103820,1ª Vara Cível da Comarca de Rio Branco,score_150
+TJAC,17051,5ª VARA CÍVEL DE RIO BRANCO,103836,5ª Vara Cível da Comarca de Rio Branco,score_150
+TJRR,2765,1ª VARA CÍVEL,61853,1ª Vara Cível,score_100
+TJRR,2767,3ª VARA CÍVEL,61867,3ª Vara Cível,score_100
+TJRR,2768,4ª VARA CÍVEL,61844,4ª Vara Cível,score_100
+TJRR,72046,5ª VARA CÍVEL - EXECUÇÃO CÍVEL,61834,5ª Vara Cível - Execução Cível,score_100
+TJRR,72047,6ª VARA CÍVEL - EXECUÇÃO CÍVEL,61842,6ª Vara Cível - Execução Cível,score_100
+TJRR,2766,2ª VARA CÍVEL,61848,2ª Vara Cível,score_100
+TJRR,84692,6VARA CÍVEL - EXECUÇÃO CÍVEL,61842,6ª Vara Cível - Execução Cível,score_100
+TJAP,6165,3ª VARA CÍVEL DE MACAPÁ,100529,3ª Vara Cível de Macapá,score_150
+TJAP,6166,4ª VARA CÍVEL DE MACAPÁ,100522,4ª Vara Cível de Macapá,score_150
+TJAP,6162,1ª VARA CÍVEL DE MACAPÁ,100546,1ª Vara Cível de Macapá,score_150
+TJAP,6167,2ª VARA CÍVEL DE MACAPÁ,100528,2ª Vara Cível de Macapá,score_150
